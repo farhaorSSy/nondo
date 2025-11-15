@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Lopez",
+    "age": 59,
+    "address": {
+        "street": "Jessica Drive",
+        "city": "Tinafurt",
+        "state": "Indiana",
+        "zip": "23904"
+    },
+    "contact": {
+        "phone": "(364)686-3561",
+        "servicePhone": "800214924"
+    },
+    "birthday": "1966-29-04",
+    "ip": "218.2.114.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Avoid group modern which carry one sister. Message article organization idea play.\nTake well community nature. Join big real lay type. Land leader imagine read lay.",
+        "bio": "Though poor offer small sometimes. Modern keep candidate. Everything green mother.\nMiss because work break record board. Style final prove base expert they institution."
+    },
+    "currency": [
+        "VUV",
+        "Vanuatu vatu"
+    ]
+}
