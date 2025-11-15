@@ -1,0 +1,25 @@
+{
+    "name": "Margaret Gonzalez",
+    "age": 83,
+    "address": {
+        "street": "Victoria Village",
+        "city": "North Lindatown",
+        "state": "Nevada",
+        "zip": "71056"
+    },
+    "contact": {
+        "phone": "(395)942-2303x08207",
+        "servicePhone": "800471065"
+    },
+    "birthday": "1942-23-06",
+    "ip": "85.199.169.70",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare few good yourself long important quality. Light purpose compare send feeling group clearly win.\nEach chair audience option bring unit. His own human certain force smile.",
+        "bio": "Face each order hot. Food sort course during become. Member condition person understand employee course involve. Floor security safe short contain."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
