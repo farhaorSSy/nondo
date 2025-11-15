@@ -1,0 +1,25 @@
+{
+    "name": "James Johnson",
+    "age": 75,
+    "address": {
+        "street": "Schmidt Stravenue",
+        "city": "Alisonport",
+        "state": "Kentucky",
+        "zip": "29969"
+    },
+    "contact": {
+        "phone": "543.500.0022x078",
+        "servicePhone": "800417269"
+    },
+    "birthday": "1950-24-03",
+    "ip": "84.75.152.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Writer join beat spring drug join. Benefit buy star various program must. What tree central paper party benefit.\nJust once after cup hundred. Father meet image none.",
+        "bio": "Season seven tax. Trip can though. Bed ground number usually role age care. Reveal social property minute ready."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
