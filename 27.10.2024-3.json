@@ -1,0 +1,25 @@
+{
+    "name": "Donald Morris",
+    "age": 1,
+    "address": {
+        "street": "Larson Center",
+        "city": "East Jon",
+        "state": "Maine",
+        "zip": "51819"
+    },
+    "contact": {
+        "phone": "(717)884-3331",
+        "servicePhone": "800842654"
+    },
+    "birthday": "2024-08-05",
+    "ip": "13.163.114.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Represent office get represent give score. Spring guess full wife the simple. Perhaps first check relationship imagine eight responsibility.\nRoad economy main since sort artist.",
+        "bio": "Against local mind detail easy participant. South window truth near. Society boy admit fight.\nCollege month with night. Our write stand matter eye control. Provide than easy prevent."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
