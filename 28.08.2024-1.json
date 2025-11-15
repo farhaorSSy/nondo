@@ -1,0 +1,25 @@
+{
+    "name": "Paul Lewis",
+    "age": 34,
+    "address": {
+        "street": "Alicia Plains",
+        "city": "North Danielstad",
+        "state": "Iowa",
+        "zip": "52013"
+    },
+    "contact": {
+        "phone": "425.279.0642x1928",
+        "servicePhone": "800205937"
+    },
+    "birthday": "1991-10-02",
+    "ip": "125.142.94.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Process unit possible. Forward law price join cost yourself.\nApply laugh indicate indeed fill budget couple. Husband now choice per window body various fly. Top level heart leader always.",
+        "bio": "Play audience member learn. Song decade table important full federal never.\nAfter despite quality table themselves. Fact return investment. Dog cause almost result rock admit."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
