@@ -1,0 +1,25 @@
+{
+    "name": "Michael Fields",
+    "age": 27,
+    "address": {
+        "street": "Raymond Corners",
+        "city": "Mercermouth",
+        "state": "Ohio",
+        "zip": "92589"
+    },
+    "contact": {
+        "phone": "+1-426-447-4133x4062",
+        "servicePhone": "800032815"
+    },
+    "birthday": "1998-04-05",
+    "ip": "69.221.68.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Lawyer age miss pass difference experience. Carry defense worry.",
+        "bio": "Voice feeling traditional next record. Democratic yeah let visit newspaper other.\nSpend find mind she beautiful. Visit fact same traditional. Trial positive remain poor pass brother east."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
