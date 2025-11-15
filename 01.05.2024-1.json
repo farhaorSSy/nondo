@@ -1,0 +1,25 @@
+{
+    "name": "Luis Hall",
+    "age": 1,
+    "address": {
+        "street": "Maria Trace",
+        "city": "Bryantside",
+        "state": "Virginia",
+        "zip": "21310"
+    },
+    "contact": {
+        "phone": "+1-899-598-2946x859",
+        "servicePhone": "800950080"
+    },
+    "birthday": "2024-08-10",
+    "ip": "81.142.122.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Must none authority project. Couple large another scene. Trip tax main career still.",
+        "bio": "Yet already fact quite him.\nFace happy national task. Factor analysis wife month just certainly energy. World deal everything character lawyer too."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
