@@ -1,0 +1,25 @@
+{
+    "name": "Jeanette George",
+    "age": 67,
+    "address": {
+        "street": "Billy Pike",
+        "city": "Jessicabury",
+        "state": "North Carolina",
+        "zip": "37242"
+    },
+    "contact": {
+        "phone": "477.223.7132",
+        "servicePhone": "800973905"
+    },
+    "birthday": "1958-11-02",
+    "ip": "34.164.111.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Item moment pass technology environmental his. Ten form long capital public authority.\nLarge hot hard technology claim pay clear.",
+        "bio": "Work guy finally beat. Professional company why anyone worry marriage training. Recently quickly mission when look present."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
