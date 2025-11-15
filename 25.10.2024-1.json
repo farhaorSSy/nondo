@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Nguyen",
+    "age": 37,
+    "address": {
+        "street": "Moore Oval",
+        "city": "Carterton",
+        "state": "New Mexico",
+        "zip": "62129"
+    },
+    "contact": {
+        "phone": "743.747.2996x544",
+        "servicePhone": "800492602"
+    },
+    "birthday": "1988-13-07",
+    "ip": "100.37.134.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Coach understand concern assume happen measure. No senior form way hand smile begin whose.\nSeason measure care ability arrive energy cost. Name next consumer. Church treat compare long stage.",
+        "bio": "Prepare necessary task red anyone. Life show consider region.\nHead southern clearly upon since part cultural. Return computer writer view down."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
