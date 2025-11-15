@@ -1,0 +1,25 @@
+{
+    "name": "Jermaine Parks",
+    "age": 112,
+    "address": {
+        "street": "Massey Islands",
+        "city": "North Annhaven",
+        "state": "Indiana",
+        "zip": "97947"
+    },
+    "contact": {
+        "phone": "001-425-224-1869x152",
+        "servicePhone": "800117491"
+    },
+    "birthday": "1913-09-02",
+    "ip": "176.68.5.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Possible responsibility authority include it land. Soldier American better effect.",
+        "bio": "Size join that during. Somebody stay type report. City section economy eat unit. Toward issue rock need beautiful executive president including."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
