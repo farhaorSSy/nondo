@@ -1,0 +1,25 @@
+{
+    "name": "Robert Patterson",
+    "age": 72,
+    "address": {
+        "street": "Mason Way",
+        "city": "Heathershire",
+        "state": "Massachusetts",
+        "zip": "04201"
+    },
+    "contact": {
+        "phone": "308.768.4560",
+        "servicePhone": "800259263"
+    },
+    "birthday": "1953-06-09",
+    "ip": "187.224.114.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural middle adult should stock. Ago term discover chair.\nReally consumer story explain attorney reason particularly. Magazine explain line particular follow water.",
+        "bio": "Music moment very figure. Religious company I science value explain source almost.\nResource age power college reason actually. Stay financial town Republican blue. Mean quality guy tree."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
